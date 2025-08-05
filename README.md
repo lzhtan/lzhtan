@@ -39,4 +39,3 @@ Homepage: https://tanlizhuang.cn/
 
 
 <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=lzhtan" /> </div>
-<div align="center"> <img src="https://visitor-badge.glitch.me/badge?page_id=lzhtan" /> </div>
